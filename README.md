@@ -1,61 +1,61 @@
-# UI/UX Task 1 – Food Delivery App Design (Future Interns Internship)
+# UI/UX Task 1 – Food Delivery App (Mobile & Desktop)
 
-This repository presents **Task 1** created as part of the **Future Interns Internship Program**.  
-The task involves designing a **food delivery mobile application**, focusing on an intuitive user experience and a visually appealing interface.
+This repository presents **Task 1** created for the **Future Interns Internship Program**.  
+The task focuses on designing a **Food Delivery Application** with both **mobile and desktop versions**, emphasizing usability, visual consistency, and responsive design.
 
 ---
 
 ## 🎯 Task Objective
 
 The objective of this task was to:
-- Design a modern **food delivery app UI**
-- Ensure smooth and intuitive user flow
-- Apply fundamental **UI/UX design principles**
-- Create a clean and engaging mobile experience
+- Design a modern **food delivery app interface**
+- Create responsive layouts for **mobile and desktop**
+- Apply strong **UI/UX fundamentals** such as accessibility, hierarchy, and user flow
+- Deliver a clean and intuitive user experience
 
 ---
 
-## 🍔 Design Overview
+## 🧩 Design Scope
 
-The design focuses on:
-- Food menu listing and categorization
+The design includes:
+- Mobile and desktop screen layouts
+- Menu browsing and food listing UI
 - Clear call-to-action buttons
-- User-friendly navigation
-- Consistent color scheme and typography
-- Mobile-first design approach
+- Consistent color palette and typography
+- User-friendly navigation and spacing
 
 ---
 
 ## 🛠 Tools Used
 
-- **Figma** – UI design, layout, and prototyping
-- **UI/UX Principles** – User-centered and accessibility-focused design
+- **Figma** – UI/UX design and prototyping
+- **Design Thinking** – User-centered approach
 
 ---
 
 ## 🔗 Figma Design Link
 
 👉 **View the complete design here:**  
-[UI/UX Task 1 – Food Delivery App (Figma)](https://www.figma.com/design/AQxiH7KgLtNuRNEnSyp1Gt/UI-UX-task-1--menu?node-id=0-1&t=ozLBfocgSahXbyRQ-1)
+[UI/UX Task 1 – Food Delivery App Design (Figma)](https://www.figma.com/design/AQxiH7KgLtNuRNEnSyp1Gt/UI-UX-task-1--menu?node-id=0-1&t=ozLBfocgSahXbyRQ-1)
 
-> Ensure you are logged into Figma and have permission to view the file.
+> Note: Please ensure you are logged into Figma and have view access enabled.
 
 ---
 
 ## 📌 About the Internship
 
-This task was created for the **Future Interns Internship**, aimed at:
-- Assessing UI/UX fundamentals
-- Understanding design thinking
-- Preparing interns for real-world app design scenarios
+This task was completed as part of the **Future Interns Internship**, which aims to:
+- Assess UI/UX design skills
+- Encourage practical design thinking
+- Prepare interns for real-world product design scenarios
 
 ---
 
-## ✨ Designer
+## ✨ Author
 
 **Payal Kumari**  
 UI/UX Designer  
-Future Interns – Internship Program
+Intern – Future Interns
 
 ---
 
